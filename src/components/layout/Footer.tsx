@@ -22,8 +22,8 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-md mb-4">
-              Pioneering the future of app development with innovative solutions
-              for brain health, fitness, dating, and crypto technology.
+              Building the next generation of apps and web tools for brain
+              health, mindfulness, and better sleep.
             </p>
             <div className="flex space-x-4">
               <a
